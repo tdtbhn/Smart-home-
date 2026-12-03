@@ -1,0 +1,12 @@
+# Build directories
+build/
+
+# Managed components (auto-downloaded by ESP-IDF)
+managed_components/
+
+# IDE settings
+.vscode/
+
+# ESP-IDF generated files
+sdkconfig.old
+dependencies.lock
